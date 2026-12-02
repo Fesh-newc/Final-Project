@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+body {
+    min-height: 100vh;      /*Height handler for the homeIntroductionParagraph.gif so that it won't misbehave randomly.*/
+    overflow: hidden;
+}
+
+/*This will reset the browser's default margins*/ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navigationBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 120px 0px 120px /*Sets values as top, right, bottom, left*/;
+    background: linear-gradient(to right, #34bee0fa, #033a53)
+}
+
+.portfolioName {
+    font-family: "Pixelify Sans", sans-serif;
+    font-weight: 500;
+    color: white;
+    font-size: 25px;
+    font-weight: Bold;
+}
+
+.navigationSections {
+    display: flex;
+    gap: 50px;
+}
+
+.navigationSections a {
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-family: "Pixelify Sans", sans-serif;
+    font-weight: 400;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.navigationBar a:hover {
+    background-color: white;
+    color: black;
+}
+
+/*Height handler for the homeIntroductionParagraph.gif so that it won't misbehave randomly.*/
+.homeContainer {
+    min-height: 100vh; 
+    display: flex;
+
+    height: 100vh; /*Used so that the homeIntroductionParagpraph.gif fills the users screen*/
+    background-image: linear-gradient(to right, rgba(114, 114, 114, 0.45) 0%, rgba(92, 92, 92, 0.25) 42%, transparent 80%), url('./homeImage/homeMainBackground.gif');
+    background-size: cover;
+    background-position: 50% 140%;
+    background-repeat: no-repeat;
+}
+
+.homeContent {
+    max-width: 500px;             /* Limits the width of the box */
+    width: 100%;                  /* Shrinks cleanly on narrow screens */
+    padding: 200px 28px;
+    background: rgb(255, 255, 255, 0);
+    font-family: "Pixelify Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-left: 35vh;
+}
+
+.homeContent h1 {
+    font-size: 2.25rem;
+    color: rgb(0, 0, 0);
+}
+
+.homeContent p {
+    font-size: 1.02rem;
+    font-weight: 400px;
+}
+
+.social a img {
+    width: 4vh;
+    height: 4vh;
+    image-rendering: pixelated;
+    transition: transform 0.2s ease;
+    margin-top: 7px;
+    margin-right: 1vh;
+    border-radius: 25%;
+}
+
+.social a:hover img {
+    transform: scale(1.15);
+}
+
