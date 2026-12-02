@@ -53,8 +53,6 @@ body {
 .homeContainer {
     min-height: 100vh; 
     display: flex;
-
-    height: 100vh; /*Used so that the homeIntroductionParagpraph.gif fills the users screen*/
     background-image: linear-gradient(to right, rgba(114, 114, 114, 0.45) 0%, rgba(92, 92, 92, 0.25) 42%, transparent 80%), url('./homeImage/homeMainBackground.gif');
     background-size: cover;
     background-position: 50% 140%;
@@ -62,8 +60,8 @@ body {
 }
 
 .homeContent {
-    max-width: 500px;             /* Limits the width of the box */
-    width: 100%;                  /* Shrinks cleanly on narrow screens */
+    max-width: 500px;   /*Limits the width of the box*/
+    width: 100%;    /*Shrinks cleanly on narrow screens*/
     padding: 200px 28px;
     background: rgb(255, 255, 255, 0);
     font-family: "Pixelify Sans", sans-serif;
