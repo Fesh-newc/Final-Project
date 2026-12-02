@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="aboutStyle.css">
+</head>
+    <body>
+        
+        <nav class="navigationBar"> 
+
+            <div class="portfolioName">
+                <h3> Jeric </h3>
+            </div>
+
+            <div class="navigationSections">
+                <a href="../Home/homeIndex.html"> Home </a> 
+                <a href="./aboutIndex.html"> About me </a>
+                <a href="../Projects/projectsIndex.html"> Projects </a>
+            </div>
+
+        </nav>
+
+        <div class="aboutMe">
+
+            <div class="aboutMeContent">
+
+                <div class="leftColumn">
+                        <h1> About me </h1>
+                        <p> 
+                            I am Jeric, an IT student who explores coding and game development to expand story and poetry
+                            creation. 
+                        </p>
+                        <p> 
+                            I spend my time, writing, experimenting, and expanding my knowledge in programming, 
+                            ensuring that I can always stay updated, while being connected towards people. 
+                        </p>
+                </div>
+
+                <div class="rightColumn">
+                    <div class="topRightSection">
+
+                        <div class="carousel">
+                            <h2> Poems/Stories </h2>
+
+                            <div class="carouselWrapper">
+                                <button class="navigationBtn" id="previousBtn"> &#10094; </button>
+
+                                    <div class = "carouselView">
+                                        <div class="carouselPath" id="carouselPath">
+                                            <a href="../About/aboutImage/Pagod.jpg" class="imageCard" data-title="Pagod" data-desc="Paano ilalaban kung ikaw na mismo ang napagod.">
+                                                <img src="../About/aboutImage/Pagod.jpg" alt="Pagod">
+                                            </a>
+                                            <a href="../About/aboutImage/When will you meet my eyes.jpg" class="imageCard" data-title="When Will You Meet My Eyes?" data-desc="Scared of what their eyes will tell.">
+                                                <img src="../About/aboutImage/When will you meet my eyes.jpg" alt="When Will You Meet My Eyes?">
+                                            </a>
+                                            <a href="../About/aboutImage/Napagod ako.jpg"class="imageCard" data-title="Napagod ako" data-desc="Napagod sa buhay na puro tanong.">
+                                                <img src="../About/aboutImage/Napagod ako.jpg" alt="Napagod ako">
+                                            </a>
+                                        </div>
+                                    </div>
+
+                                <button class = "navigationBtn" id = "nextBtn"> &#10095; </button>
+                            </div>
+
+                            <div class = "selectedWork">
+                                <h4 id = "workTitle"> Title </h4>
+                                <p id = "workDescription"> Description </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "bottomRightSection">
+                        <h2> Skills & Hobbies </h2>
+                            <div class="skillBox">
+                                <div class="skills">
+                                    <h4> Programming Skills </h4>
+                                        <ul> 
+                                            <li> C++ </li>
+                                            <li> C# (.NET Form) </li>
+                                            <li> Basic website dev (HTML, JS, CSS) </li>
+                                            <li> Java </li>
+                                        </ul>
+                                </div>
+                                <div class="skills">
+                                    <h4> Skills </h4>
+                                        <ul>
+                                            <li> Communication skills (English and Filipino) </li>
+                                            <li> Discrete math </li>
+                                            <li> Problem solving </li>
+                                        </ul>
+                                </div>
+                                <div class="skills">
+                                    <h4> Hobbies </h4>
+                                        <ul> 
+                                            <li> Fountain pen writing </li>
+                                            <li> Tagalog/English poetry and story writing </li>
+                                            <li> Puzzle solving </li>
+                                        </ul>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+        
+        <script src="aboutScript.js"></script> 
+    
+    </body>
+
+</html>
